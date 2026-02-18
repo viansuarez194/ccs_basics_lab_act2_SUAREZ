@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling a Web Using Internal and External CSS </title>
+</head>
+<body>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+ 
+}
+
+h2, p, h1 {
+  margin: 10px;
+  text-align: center;
+   font-size:x-large;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+    justify-content: center;
+
+  
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+footer {
+  background-color: #333333;;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+.gallery{ /* dito yung design para sa mga images*/
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* auto fit sya para ron sa size na ilalagay na images*/
+    gap: 15px;
+    padding: 20px;
+}
+.gallery-item img{ /* size nung mga images*/
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px; /* border ng image*/
+    transition: transform 0.3s;
+}
+.gallery-item img:hover{
+    transform: scale(1.05); /* pag tumapat yung cursor sa image ay mag hhover sya na parang zoom but konti lang since 1.05 lang*/
+}
+h1:hover{
+    color: rgb(42, 109, 136);
+}
+
+footer p:hover{
+       color: rgb(42, 109, 136);
+}
+header h2:hover{
+       color: rgb(42, 109, 136);
+}
+</style>
+</head>
+<body>
+
+    <header>
+  <h2>WELCOME TO MY PERSONAL WEBSITE!</h2>
+</header>
+
+<ul>
+  <li><a href="index.html">HOME PAGE</a></li>
+  <li><a href="about.html">ABOUT PAGE</a></li>
+  <li><a href="gallery.html">GALLERY PAGE</a></li>
+</ul>
+
+<h2>GALLERY PAGE</h2>
+<h1 style="text-decoration: overline;">VIAN CYRUZ G. SUAREZ</h1>
+
+  
+  <section class ="gallery">
+        <div class ="gallery-item"><img src ="gal1.jpg"></div> <!--image 1-->
+        <div class ="gallery-item"><img src ="gal2.jpg"></div> <!--image 2-->
+        <div class ="gallery-item"><img src ="gal3.jpg"></div> <!--image 3-->
+        <div class ="gallery-item"><img src ="gal4.jpg"></div> <!--image 4-->
+
+    </section> 
+    
+ <footer>
+  <p>&copy 2026 VIAN | All rights reserved.</p>
+</footer>
+
+</body>
+</html>
